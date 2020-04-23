@@ -144,49 +144,62 @@ Perintah tersebut berfungsi memanggil halaman TambahAlamatComponent.
 Perinth tersebut berfungsi **memanggil fungsi tambahAlamat() pada saat tombol TAMBAH ALAMAT ditekan**.
  
 
+![24](https://user-images.githubusercontent.com/62321785/80126865-bfb75e00-85bd-11ea-8719-1750c6d44a39.png)
+
 
 26. Dan hasilnya seperti gambar dibawah adalah Dialog Penambahan Alamat
  
+![25](https://user-images.githubusercontent.com/62321785/80126877-c47c1200-85bd-11ea-9929-0bb5f3515eac.png)
 
 
 **Menambahkan Dialog Detail Alamat**
 
 27. Langkah pertama adalah menulis perintah **ng generate component detail-alamat** pada cmd dan akan mengasilkan beberapa file.
 
- 
+ ![26](https://user-images.githubusercontent.com/62321785/80126886-c5ad3f00-85bd-11ea-9d00-f3fe637ee31f.png)
+
 28. Selanjutnya menambahkan kode HTML pada detail-alamat.component.html
  
+![27](https://user-images.githubusercontent.com/62321785/80126891-c7770280-85bd-11ea-8108-ff5ebac75a58.png)
+
 
 29. Selanjutnya menambahkan  komponen **DetailAlamatComponent** pada **EntryComponents** dalam file app.module.ts. Kemudian tambahkan juga komponen **DetailAlamatComponent** pada app.component.
  
- 
+ ![28](https://user-images.githubusercontent.com/62321785/80126898-ca71f300-85bd-11ea-9c99-6f42901aa7ac.png)
+
 
 30. Kemudian panggil fungsi **detailAlamat()** melalui tombol **DETAIL** pada list menu.
 
- 
+ ![29](https://user-images.githubusercontent.com/62321785/80126911-cd6ce380-85bd-11ea-92d1-fb3345bcc14a.png)
 
 31. Dan hasilnya seperti gambar dibawah adalah Dialog Detail Alamat
      ==> Dialog detail alamat digunakan untuk menampilkan data alamat secara detail. Proses untuk membuat dialog detail alamat ini sama seperti saat membuat dialog tambah alamat. Perbedaannya hanyalah pada kode HTML pada dialog yang dibuat. 
 
+![30](https://user-images.githubusercontent.com/62321785/80126918-cfcf3d80-85bd-11ea-9775-db8d2054034d.png)
 
- 
+
 **Membuat Dialog Konfirmasi Hapus Data**
 
 32. Langkah pertama, membuat komponen dialog-konfirmasi
  
+![31](https://user-images.githubusercontent.com/62321785/80126924-d1990100-85bd-11ea-865f-89b3e9b16f73.png)
 
 33. Selanjutnya menambahkan  komponen** DialogKonfirmasiComponent** pada **EntryComponents** dalam file app.module.ts. Kemudian tambahkan juga komponen **DialogKonfirmasiComponent** pada app.component.
  
+![32](https://user-images.githubusercontent.com/62321785/80126927-d2ca2e00-85bd-11ea-95e2-6613917dc699.png)
+
 
 34. Selanjutnya tambahkan kode HTML pada file **dialog-konfirmasi/dialog-konfirmasi.html**
  
+![33](https://user-images.githubusercontent.com/62321785/80126940-d52c8800-85bd-11ea-8a34-679bea79c16a.png)
 
 35. menambahkan fungsi **konfirmasi()** pada **dialog-konfirmasi/dialog-konfirmasi.ts** untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus!.
  
-
+![34](https://user-images.githubusercontent.com/62321785/80126947-d65db500-85bd-11ea-8063-3cb8c5f174e0.png)
 
 36. Dan hasilnya seperti gambar dibawah adalah Dialog Konfirmasi Hapus.
  
+![35](https://user-images.githubusercontent.com/62321785/80126951-d8c00f00-85bd-11ea-9c39-4f64e23fe77f.png)
 
 
 **Membuat Dialog Edit Data**
@@ -195,38 +208,42 @@ Perinth tersebut berfungsi **memanggil fungsi tambahAlamat() pada saat tombol TA
 
 **Membuat API menggunakan Codeigniter**
 
-
 38. Pastikan perangkat  sudah memiliki  **Apache web service atau memiliki xampp.**
 **API (Application Programming Interface)** ini digunakan untuk media komunikasi antara aplikasi Angular dengan database. Hal ini dilakukan karena Angular tidak dapat berkomunikasi secara langsung dengan SQL database yang ada pada server. 
 
 	-Instalasi Codeigniter
 File dapat diunduh dari repositori **github https://github.com/faridsurya/restapi_codeigniter3**. Ekstraksi file aplikasi dan pindahkan pada folder htdocs pada XAMPP. Ubah nama folder menjadi **rest-api.**
 
- 
+![36](https://user-images.githubusercontent.com/62321785/80126956-d958a580-85bd-11ea-90e8-366da5e0eaa0.png)
+
 
 39. Pertama, kita perlu untuk memasang modul HTTP pada app.module.ts
 
- 
+ ![37](https://user-images.githubusercontent.com/62321785/80126960-da89d280-85bd-11ea-9cad-971d03e76a45.png)
+
 
 40. Berikutnya adalah membuat api.service.ts dengan menjalankan perintah berikut ini melalui terminal. Perintah **ng g service api** akan menciptakan dua file yaitu **api.service.spec.ts dan api.service.ts**
 
-
+![38 (2)](https://user-images.githubusercontent.com/62321785/80126964-dbbaff80-85bd-11ea-806f-4bc4d7fb99a1.png)
 
 41. Menuliskan kode berikut ini pada file api.service.ts.
 
- 
+![39](https://user-images.githubusercontent.com/62321785/80126976-deb5f000-85bd-11ea-8f8a-07410a6ef5f3.png)
 
+ 
 42. Selanjutnya adalah membuat fungsi pada api.service.ts.
 
+ ![40](https://user-images.githubusercontent.com/62321785/80126985-e1184a00-85bd-11ea-8c16-ba1525f7bc30.png)
 
- 
 43. Setelah itu, memanggil data pada server melalui component app.component.ts
 Terdapat tiga bagian kode yang harus ditambahkan pada file app.component.ts. Kode this.getData() akan dieksekusi ketika halaman tersebut ditampilkan. Kode this.getData() akan mengeksekusi fungsi getData(). Service yang dipanggil pada fungsi tersebut adalah fungsi status() yang memanggil data dari server http://localhost/rest-api/index.php/api/status.
+
+
+ 
  
 
-
 44. Jalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian Network dan terdapat tulisan **ok** pada **status**  yaitu permintaan data dari aplikasi Angular sudah berjalan dengan baik dan memperoleh response dari server sesuai dengan yang diharapkan.
-
+![41](https://user-images.githubusercontent.com/62321785/80126988-e2497700-85bd-11ea-92af-b2bf82282b2d.png)
  
 
 **Menampilkan Data Server**
@@ -234,21 +251,24 @@ Terdapat tiga bagian kode yang harus ditambahkan pada file app.component.ts. Kod
 	-Menyediakan Data pada API
 45. Pertama, Membuat Mysql database. Untuk melakukan hal ini, buatlah data dummy pada Mysql database. Buka aplikasi Phpmyadmin melalui browser dengan alamat **localhost/phpmyadmin**. Buatlah database baru dengan nama **buku_alamat.**
 Kesalahan saya saat membuat data adalah id nya belum AUTO_INCREMENT dan kode pos seharusnya tidak di spasi. 
- 
-
+![42](https://user-images.githubusercontent.com/62321785/80126990-e37aa400-85bd-11ea-83af-c9513d2d6d2a.png)
 
 46. Membuat data sample dengan mengeksekusi kode sql.
+
+ ![43](https://user-images.githubusercontent.com/62321785/80126996-e5446780-85bd-11ea-9f33-737ffd22eb58.png)
 
  
 
 47. Buka file pada **application/config/database.php** kemudian isikan **buku_alamat** pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama.
 
- 
+![44](https://user-images.githubusercontent.com/62321785/80127002-e6759480-85bd-11ea-9f32-edfa2155be21.png)
 
+ 
 48. Berikutnya membuka file **application/controllers/Api.php** yang ada pada aplikasi **API Codeigniter.**
 Kode pada gambar dibawah merupakan contoh API yang siap kita gunakan. Nama fungsi setelah tanda underscore (_) adalah metode transmisi data via HTTP. Misalnya data_get() maka itu berarti fungsi tersebut dapat diakses melalui url **http://localhost/rest-api/index.php/api/data** dengan metode GET.
 
- 
+ ![45](https://user-images.githubusercontent.com/62321785/80126850-bc23d700-85bd-11ea-9ef9-90af22014bda.png)
+
 
 **Menampilkan Data pada Aplikasi Angular**
 
