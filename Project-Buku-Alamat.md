@@ -34,53 +34,59 @@ File utama pengembangan ada pada folder app. Folder tersebut berisi beberapa fil
 5. Pada project buku-alamat, kita akan menggunakan Material Desain sebagai framework UI. Yang dapat diakses melalui http://material.angular.io
 	
  
+![5](https://user-images.githubusercontent.com/62321785/80119560-0f912780-85b4-11ea-81ae-5c0cad93609a.png)
 
-6. Untuk mengintegrasikan MD kedalam project Angular dengan perintah ng add @angular/material, kemudian pilih tema yang akan digunakan dalam project.
+6. Untuk mengintegrasikan MD kedalam project Angular dengan perintah **ng add @angular/material** , kemudian pilih tema yang akan digunakan dalam project.
 
-
+![6 (2)](https://user-images.githubusercontent.com/62321785/80119569-11f38180-85b4-11ea-9158-7711ae651435.png)
 
 **Menerapkan Template dalam Aplikasi**
 
 7. Memasukkan modul komponen Material Desain kedalam modul app.module.ts
  
+![7 (2)](https://user-images.githubusercontent.com/62321785/80119579-13bd4500-85b4-11ea-8736-2e902b9f51a8.png)
 
 
 8. Memasukkan komponen desain pada app.component.html
 Selanjutnya adalah memasukkan komponen MD kedalam file app.component.html. 
 Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar yang disediakan dalam module project. 
 
- 
+![8 (2)](https://user-images.githubusercontent.com/62321785/80119592-19b32600-85b4-11ea-8905-678052787a00.png)
 
-**Membuat Desain UI **
+
+** Membuat Desain UI **
+
 	-Membuat Toolbar
 
 9. Langkah pertama adalah menambahkan tombol Buat Alamat yang diletakkan pada sisi kanan Toolbar. Yaitu dengan menambahkan CSS pada file app.component.css
  
-
+![9 (2)](https://user-images.githubusercontent.com/62321785/80119604-1d46ad00-85b4-11ea-9dce-ebf61545c5c3.png)
 
 10. Selanjutnya adalah menambahkan  modul komponen Button pada app.module.ts
 
- 
+![10 (2)](https://user-images.githubusercontent.com/62321785/80119606-1e77da00-85b4-11ea-9c25-2d4a025a893f.png)
+
 
 11. Selanjutnya menambahkan button pada app.component.html didalam Toolbar
 
+![11 (2)](https://user-images.githubusercontent.com/62321785/80119524-03a56580-85b4-11ea-87f8-b6b5cf8e4b71.png)
 
- 
+
          -Membuat Card Daftar Alamat
 
 12. Selanjutnya adalah membuat Card daftar alamat yang digunakan untuk menampilkan data alamat. Komponen yang dugunakan adalah Card, List, Icon, dan Button.
 Langkah pertama adalah memasukkan komponen Card, List, dan Icon kedalam app.module.ts
 
- 
+ ![12 (2)](https://user-images.githubusercontent.com/62321785/80119535-07d18300-85b4-11ea-966a-38901bab83b6.png)
 
-13. Selanjutnya adalah membuat desain card pada app.component.html. Kita perlu menambahkan gambar dengan nama **avatar.png **dan di simpan pada folder **src/assets** agar gambar tersebut muncul sebagai avatar pada list yang dibuat.
+13. Selanjutnya adalah membuat desain card pada app.component.html. Kita perlu menambahkan gambar dengan nama **avatar.png ** dan di simpan pada folder **src/assets** agar gambar tersebut muncul sebagai avatar pada list yang dibuat.
 
- 
+ ![13 (2)](https://user-images.githubusercontent.com/62321785/80119550-0bfda080-85b4-11ea-9f5b-8187a343b108.png)
 
 14. Selanjutnya menambahkan CSS pada app.component.css. 
 CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah.
 
- 
+ ![14](https://user-images.githubusercontent.com/62321785/80119556-0e5ffa80-85b4-11ea-8e3d-b004bc3b63b0.PNG)
 
 15. Dan hasilnya seperti gambar dibawah adalah Desain User Interface (UI) 
 
