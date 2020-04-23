@@ -336,6 +336,7 @@ Tahap ini kita akan menampilkan detail data yang tersimpan. Kita akan melakukan 
 59. Pertama, sesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html.
 Membuka detail alamat dieksekusi oleh perintah (click)="detailAlamat(item)". Parameter item merupakan object yang didalamnya terdapat data-data alamat (nama, email, hp, dll).
 
+![56 1](https://user-images.githubusercontent.com/62321785/80133261-2c832600-85c7-11ea-94a0-c9764e5b79fb.png)
 
 
 60. Kedua, buka file app.component.ts dan sesuaikan kode dengan kode modul.
@@ -391,7 +392,7 @@ Variabel data akan diisi oleh data detail alamat jika nilai variabel itemData be
 
 ![65](https://user-images.githubusercontent.com/62321785/80131603-acf45780-85c4-11ea-9ad8-a29d09cecd78.png)
 
-69. Dan hasil project buku-alamat pada localhost:4200	
+69. Dan hasil project buku-alamat pada **localhost:4200**	
  
 
 ![66](https://user-images.githubusercontent.com/62321785/80131611-af56b180-85c4-11ea-8510-8d83d48f7a2e.png)
@@ -400,7 +401,7 @@ Variabel data akan diisi oleh data detail alamat jika nilai variabel itemData be
 
 Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. 
 
-70. Perintah** ng build --base-href ./**  akan menciptakan folder **dist** pada proyek Angular.
+70. Perintah **ng build --base-href ./**  akan menciptakan folder **dist** pada proyek Angular.
  
 ![67](https://user-images.githubusercontent.com/62321785/80131617-b087de80-85c4-11ea-9aec-971b1b20d5d7.png)
 
@@ -410,7 +411,7 @@ Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah me
 ![68](https://user-images.githubusercontent.com/62321785/80131622-b251a200-85c4-11ea-9029-df281cebb770.png)
 
 
-72. Akses melalui browser dengan alamat **localhost/buku-alamat**. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web.
+72. Akses melalui browser dengan alamat **localhost/buku-alamat**. Ini adalah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web.
  
 ![69](https://user-images.githubusercontent.com/62321785/80131628-b54c9280-85c4-11ea-9612-67d58a1fdb6f.png)
 
