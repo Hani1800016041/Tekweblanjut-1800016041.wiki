@@ -239,10 +239,11 @@ File dapat diunduh dari repositori **github https://github.com/faridsurya/restap
 Terdapat tiga bagian kode yang harus ditambahkan pada file app.component.ts. Kode this.getData() akan dieksekusi ketika halaman tersebut ditampilkan. Kode this.getData() akan mengeksekusi fungsi getData(). Service yang dipanggil pada fungsi tersebut adalah fungsi status() yang memanggil data dari server http://localhost/rest-api/index.php/api/status.
 
 
- 
- 
+ ![tambahan](https://user-images.githubusercontent.com/62321785/80130620-1a9f8400-85c3-11ea-97ca-0bba712349df.png)
 
+ 
 44. Jalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian Network dan terdapat tulisan **ok** pada **status**  yaitu permintaan data dari aplikasi Angular sudah berjalan dengan baik dan memperoleh response dari server sesuai dengan yang diharapkan.
+
 ![41](https://user-images.githubusercontent.com/62321785/80126988-e2497700-85bd-11ea-92af-b2bf82282b2d.png)
  
 
@@ -251,6 +252,7 @@ Terdapat tiga bagian kode yang harus ditambahkan pada file app.component.ts. Kod
 	-Menyediakan Data pada API
 45. Pertama, Membuat Mysql database. Untuk melakukan hal ini, buatlah data dummy pada Mysql database. Buka aplikasi Phpmyadmin melalui browser dengan alamat **localhost/phpmyadmin**. Buatlah database baru dengan nama **buku_alamat.**
 Kesalahan saya saat membuat data adalah id nya belum AUTO_INCREMENT dan kode pos seharusnya tidak di spasi. 
+
 ![42](https://user-images.githubusercontent.com/62321785/80126990-e37aa400-85bd-11ea-83af-c9513d2d6d2a.png)
 
 46. Membuat data sample dengan mengeksekusi kode sql.
@@ -274,25 +276,28 @@ Kode pada gambar dibawah merupakan contoh API yang siap kita gunakan. Nama fungs
 
 49. Pertama, update file api.service.ts 
 
- 
-	
+ ![46](https://user-images.githubusercontent.com/62321785/80130630-1f643800-85c3-11ea-9505-4854ff5148b8.png)
+
 50. Kedua, Update file app.component.ts.
 
- 
+ ![47](https://user-images.githubusercontent.com/62321785/80130639-212dfb80-85c3-11ea-97db-9ff11e7e93af.png)
 
+	
 51. Jalankan aplikasi Angular dan periksa apakah data alamat yang disediakan oleh API Codeigniter sudah tersedia dengan memeriksa Network pada Browser.
 Gambar di bawah adalah respon data yang dihasilkan oleh fungsi getData()
 
- 
+ ![48](https://user-images.githubusercontent.com/62321785/80130649-2428ec00-85c3-11ea-97ee-0bd01a928734.png)
+
 	
 52. Ketiga, update file app.component.html.
 Kode ***ngFor="let item of dataAlamat"** yang ada pada tag list-item akan melakukan perulangan sepanjang data dataAlamat yang merupakan hasil dari pembacaan data pada server.
 
- 
+ ![49](https://user-images.githubusercontent.com/62321785/80130657-2723dc80-85c3-11ea-8f84-5fdc2f7f07f7.png)
 
 53. Merupakan contoh tampilan data yang berhasil diambil dari server.
 
- 
+ ![50](https://user-images.githubusercontent.com/62321785/80130659-28550980-85c3-11ea-8612-80354c031be7.png)
+
 
 **Menambahkan Data Baru**
 
