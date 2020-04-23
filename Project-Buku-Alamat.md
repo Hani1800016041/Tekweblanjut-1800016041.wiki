@@ -1,23 +1,23 @@
 # **Buku Alamat**
 
-Membuat project baru dengan menggunakan template angular dengan nama **buku-alamat**. Sebelum membuat project, pastikan sudah menginstall ****NodeJS**** dan **NPM **pada komputer, dan pastinya **angular** sudah ada dikomputer kita.
+Membuat project baru dengan menggunakan template angular dengan nama **buku-alamat**. Sebelum membuat project, pastikan sudah menginstall ****NodeJS**** dan **NPM ** pada komputer, dan pastinya **angular** sudah ada dikomputer kita.
 Berikut adalah langkah-langkah membuat project buku-alamat dengan Angular :
 
 1. Pertama, kita masuk kedalam cmd, setelah itu kita buat project baru dengan perintah **ng new buku-alamat**. Perintah tersebut akan menghasilkan _output Would you like to add Angular routing? (y/N)_. _Ketik y_ untuk membuat Angular Routing yang berfungsi untuk mengatur navigasi halaman.Selanjutnya akan muncul pertanyaan _Which stylesheet format would you like to use?. Pilihlah CSS_ untuk membuat pengaturan style desain menggunakan CSS.Pastikan perangkat terhubung dengan internet, karena ada beberapa komponen yang mengharuskan terhubung dengan internet.
- 
 
- 
+![image](https://user-images.githubusercontent.com/62321785/80118766-0fdcf300-85b3-11ea-9a32-440788d88b3f.png)
 
+![1 (2)](https://user-images.githubusercontent.com/62321785/80118808-1cf9e200-85b3-11ea-9619-bb24f6401418.png)
 
 2. Selanjutnya adalah **cd buku-alamat** untuk masuk kedalam project yang sudah kita buat. Setelah masuk kedalam folder buku-alamat tulislah perintah **ng serve.**
 Tanda proses ini berhasil adalah munculnya informasi **Compiled successfully**. 
 Kemudian buka browser dan arahkan ke alamat **localhost:4200.** Artinya sistem Angular membuat server portable yang dapat diakses pada alamat domain localhost dengan port 4200.
 
-
+![2 (2)](https://user-images.githubusercontent.com/62321785/80118838-2420f000-85b3-11ea-95b3-65d8c487a22b.png)
 
 3. Gambar dibawah adalah menampilkan aplikasi Angular yang berhasil dibuat. 
 
- 
+![3](https://user-images.githubusercontent.com/62321785/80118869-2c792b00-85b3-11ea-9d14-1fc213219af8.png)
 
 4. Struktur file pada Angular adalah sebagai berikut:
 File utama pengembangan ada pada folder app. Folder tersebut berisi beberapa file diantaranya:
@@ -28,7 +28,7 @@ File utama pengembangan ada pada folder app. Folder tersebut berisi beberapa fil
 • app.component.ts untuk menuliskan perintah-perintah program termasuk algoritma.
 • app.module.ts file utama aplikasi untuk mengatur library-libary yang digunakan termasuk mengatur routing dan component yang digunakan.
 
-
+![4 (2)](https://user-images.githubusercontent.com/62321785/80118949-44e94580-85b3-11ea-9127-6c2d23563442.png)
  
 
 5. Pada project buku-alamat, kita akan menggunakan Material Desain sebagai framework UI. Yang dapat diakses melalui http://material.angular.io
