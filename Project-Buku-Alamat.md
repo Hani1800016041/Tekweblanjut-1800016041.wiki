@@ -1,6 +1,6 @@
 # **Buku Alamat**
 
-Membuat project baru dengan menggunakan template angular dengan nama **buku-alamat**. Sebelum membuat project, pastikan sudah menginstall ****NodeJS**** dan **NPM ** pada komputer, dan pastinya **angular** sudah ada dikomputer kita.
+Membuat project baru dengan menggunakan template angular dengan nama **buku-alamat**. Sebelum membuat project, pastikan sudah menginstall ****NodeJS**** dan **NPM** pada komputer, dan pastinya **angular** sudah ada dikomputer kita.
 Berikut adalah langkah-langkah membuat project buku-alamat dengan Angular :
 
 1. Pertama, kita masuk kedalam cmd, setelah itu kita buat project baru dengan perintah **ng new buku-alamat**. Perintah tersebut akan menghasilkan _output Would you like to add Angular routing? (y/N)_. _Ketik y_ untuk membuat Angular Routing yang berfungsi untuk mengatur navigasi halaman.Selanjutnya akan muncul pertanyaan _Which stylesheet format would you like to use?. Pilihlah CSS_ untuk membuat pengaturan style desain menggunakan CSS.Pastikan perangkat terhubung dengan internet, karena ada beberapa komponen yang mengharuskan terhubung dengan internet.
@@ -90,50 +90,55 @@ CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri
 
 15. Dan hasilnya seperti gambar dibawah adalah Desain User Interface (UI) 
 
- 
+ ![15](https://user-images.githubusercontent.com/62321785/80121168-289ad800-85b6-11ea-92f1-4ae9104df9f7.png)
+
 
 **Membuat List Menu**
 
 16. Langkah pertama adalah menambahkan kode pada bagian  app.module.ts
 
- 
+ ![16](https://user-images.githubusercontent.com/62321785/80121173-2a649b80-85b6-11ea-8b36-6cafa11bfa96.png)
+
 
 17. Selanjutnya adalah memasukkan komponen mat icon dan mat menu seperti gambar dibawah pada app.component.html
  
+
+![17](https://user-images.githubusercontent.com/62321785/80121183-2cc6f580-85b6-11ea-9f64-0db12bfa10ab.png)
 
 
 18. Dan hasilnya seperti gambar dibawah adalah List Menu.
 List menu merupakan komponen Material Desain untuk menampilkan daftar menu dalam tampilan popup yang muncul setelah sebuah tombol ditekan. Daftar menu yang akan kita tampilkan adalah DETAIL, EDIT, dan DELETE.
 
- 
+ ![17 1](https://user-images.githubusercontent.com/62321785/80121178-2c2e5f00-85b6-11ea-922e-126b47547fae.png)
 
 **Membuat Dialog Penambahan Alamat**
 
 19. Langkah yang pertama adalah menambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts
 
- 
+ ![18](https://user-images.githubusercontent.com/62321785/80121190-2e90b900-85b6-11ea-8431-dcbf3671cee2.png)
+
 
 20. Selanjutnya adalah membuat Component baru untuk membuat desain dialog dengan perintah  **ng generate component 
 tambah-alamat** . Pastikan terminal sudah mengarah pada project Angular. 
 
- 
+ ![19](https://user-images.githubusercontent.com/62321785/80121200-318ba980-85b6-11ea-82c0-b266f8b7673e.png)
 
 21. Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts
 
- 
+ ![20](https://user-images.githubusercontent.com/62321785/80121126-1c167f80-85b6-11ea-8712-ea759c1112e8.png)
 
 22. Selanjutnya menambahkan komponen **TambahAlamat** tersebut pada atribut **EntryComponents** yang ada pada app.module.ts.
  
+![21](https://user-images.githubusercontent.com/62321785/80121139-20db3380-85b6-11ea-9530-5c71e984a538.png)
 
-	
 23. Membuat desain HTML untuk menambahkan alamat baru. Pada file **tambah-alamat/tambah-alamat.component.html**
  
-
+![22](https://user-images.githubusercontent.com/62321785/80121145-22a4f700-85b6-11ea-986c-262303e6886b.png)
 
 24. Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts.
 Perintah tersebut berfungsi memanggil halaman TambahAlamatComponent.
 
- 
+ ![23](https://user-images.githubusercontent.com/62321785/80121158-26d11480-85b6-11ea-9b97-81ae4c14b365.png)
 
 25. Menambahkan perintah **(click)="tambahAlamat()"** pada file app.component.html.
 Perinth tersebut berfungsi **memanggil fungsi tambahAlamat() pada saat tombol TAMBAH ALAMAT ditekan**.
