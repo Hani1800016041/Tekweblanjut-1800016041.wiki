@@ -2,6 +2,7 @@ Membuat project baru dengan menggunakan template angular dengan nama buku-alamat
 1.	Pertama, kita masuk kedalam cmd, setelah itu kita buat project baru dengan perintah ng new buku-alamat. Perintah tersebut akan menghasilkan output Would you like to add Angular routing? (y/N). Ketik y untuk membuat Angular Routing yang berfungsi untuk mengatur navigasi halaman.Selanjutnya akan muncul pertanyaan Which stylesheet format would you like to use?. Pilihlah CSS untuk membuat pengaturan style desain menggunakan CSS.Pastikan perangkat terhubung dengan internet, karena ada beberapa komponen yang mengharuskan terhubung dengan internet.
  
 ![image](https://user-images.githubusercontent.com/62321785/80056395-4df3fb80-854e-11ea-9b89-6e39f3f89fd4.png)
+
 ![image](https://user-images.githubusercontent.com/62321785/80056407-58ae9080-854e-11ea-9e60-251a7d24bf7e.png)
 
 2.	Selanjutnya adalah cd buku-alamat untuk masuk kedalam project yang sudah kita buat. Setelah masuk kedalam folder aplikasi Angular tulislah perintah ng serve.
