@@ -303,26 +303,31 @@ Kode ***ngFor="let item of dataAlamat"** yang ada pada tag list-item akan melaku
 
 54. Pertama, buka kembali file api.service.ts dan sesuaikan kodenya sesuai modul 
  
+![api service lengkap](https://user-images.githubusercontent.com/62321785/80131499-88987b00-85c4-11ea-9e24-94e388c8951d.png)
 
 
 55. Kedua, buka file tambah-alamat.component.ts. Sesuaikan kode terhadap penambahan kode pada modul.
 
- 
-	
+![52](https://user-images.githubusercontent.com/62321785/80131510-8cc49880-85c4-11ea-8107-dd06e461499c.png)
+
+
 56. Ketiga, buka file tambah-alamat.component.html dan sesuaikan kode seperti modul.
 Pada contoh ini, kita menggunakan [(ngModel)] untuk mengambil data input. 
  
+![53](https://user-images.githubusercontent.com/62321785/80131515-8f26f280-85c4-11ea-82dd-eb6cf50cfaa1.png)
 
 
 57. Keempat, tambahkan modul Form pada app.module.ts
  
+![54](https://user-images.githubusercontent.com/62321785/80131534-93eba680-85c4-11ea-833f-3688bde7bc2e.png)
 
 
 **Membuat List Daftar Alamat Otomatis Diperbarui**
 
 58. Untuk membuat data secara otomatis diperbarui ketika terdapat pembaruan data, buka file app.component.ts dan sesuaikan code seperti modul.
 
- 
+ ![55](https://user-images.githubusercontent.com/62321785/80131540-964e0080-85c4-11ea-960e-be19c6a877a5.png)
+
 
 **Menampilkan Data**
 
@@ -330,23 +335,25 @@ Tahap ini kita akan menampilkan detail data yang tersimpan. Kita akan melakukan 
 
 59. Pertama, sesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html.
 Membuka detail alamat dieksekusi oleh perintah (click)="detailAlamat(item)". Parameter item merupakan object yang didalamnya terdapat data-data alamat (nama, email, hp, dll).
- 
+
 
 
 60. Kedua, buka file app.component.ts dan sesuaikan kode dengan kode modul.
 Atribut data:item pada object dialogRef akan mengirimkan data item ke komponen dialog detail data.
 
- 
+![57 11](https://user-images.githubusercontent.com/62321785/80131550-99e18780-85c4-11ea-91fd-4b8c0f06a65c.png)
+
 
 61. Ketiga, buka file detail-alamat.component.ts dan sesuaikan kode seperti modul.
 Object data : any merupakan variabel yang dapat dibaca pada komponen HTML.
 
- 
+ ![58](https://user-images.githubusercontent.com/62321785/80131555-9bab4b00-85c4-11ea-9caa-8ec456700d63.png)
 
 62. Keempat, buka file **detail-alamat.component.html** dan sesuaikan kode sesuai modul.
 {{data.nama}} akan menampilkan variabel nama yang diperoleh dari list data. Nama atribut pada objek data merupakan nama atribut yang ada pada database.
 
- 
+ ![59](https://user-images.githubusercontent.com/62321785/80131565-9e0da500-85c4-11ea-9d08-79a2ac85a3d3.png)
+
 
 **Memperbarui Data**
 
@@ -355,35 +362,39 @@ Untuk memperbarui data, kita akan menggunakan desain UI yang sama dengan fungsi 
 63. Pertama, buka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item)).
 
  
+![60](https://user-images.githubusercontent.com/62321785/80131569-9f3ed200-85c4-11ea-8fd3-99baead5acd5.png)
 
 64. Kedua, sesuaikan kode pada app.component.ts sehingga fungsi untuk menampilkan dialog formulir.
 Parameter data akan dikirimkan ke dialog sebagai data masukan yang ditampilkan pada formulir. Proses ini mirip dengan prosedur untuk menampilkan detail data yang sudah dibahas pada bagian sebelum ini.
 
- 
-	
+ ![61](https://user-images.githubusercontent.com/62321785/80131578-a2d25900-85c4-11ea-8b07-f689cd8c62f6.png)
+
 65. Ketiga, sesuaikan file tambah-alamat.component.ts seperti modul.
 Variabel data akan diisi oleh data detail alamat jika nilai variabel itemData bernilai null.
 
- 
+ ![62](https://user-images.githubusercontent.com/62321785/80131584-a5cd4980-85c4-11ea-9665-5696508c4329.png)
 
+	
 66. Kita juga perlu melakukan modifikasi juga terhadap file app.component.ts untuk fungsi buatAlamat() agar fungsi simpan(data) memiliki dua fungsi yakni menambahkan data baru atau memperbarui data yang sudah ada. Sesuaikan kode pada app.component.ts menjadi seperti modul.
  
+![63 baru](https://user-images.githubusercontent.com/62321785/80131593-a960d080-85c4-11ea-80a8-8fb0d5f11daf.png)
 
 
 **Menghapus Data**
 
 67. Untuk menambahka fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada app.component.ts
  
+![64](https://user-images.githubusercontent.com/62321785/80131600-ab2a9400-85c4-11ea-86d2-4a31e7ead8b3.png)
 
 	
 68. Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter **id** data.
 
- 
-
+![65](https://user-images.githubusercontent.com/62321785/80131603-acf45780-85c4-11ea-9ad8-a29d09cecd78.png)
 
 69. Dan hasil project buku-alamat pada localhost:4200	
  
 
+![66](https://user-images.githubusercontent.com/62321785/80131611-af56b180-85c4-11ea-8510-8d83d48f7a2e.png)
 
 **Mendistribusikan Aplikasi ke Website**
 
@@ -391,16 +402,17 @@ Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah me
 
 70. Perintah** ng build --base-href ./**  akan menciptakan folder **dist** pada proyek Angular.
  
-
+![67](https://user-images.githubusercontent.com/62321785/80131617-b087de80-85c4-11ea-9aec-971b1b20d5d7.png)
 
 71. File-file  dibawah ini merupakan file hasil deployment Angular yang dapat dijalankan di berbagai lingkungan misalnya web, ekstensi Chrome, aplikasi desktop, maupun aplikasi mobile. Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah **buku-alamat**.
 
  
+![68](https://user-images.githubusercontent.com/62321785/80131622-b251a200-85c4-11ea-9029-df281cebb770.png)
 
 
 72. Akses melalui browser dengan alamat **localhost/buku-alamat**. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web.
  
-
+![69](https://user-images.githubusercontent.com/62321785/80131628-b54c9280-85c4-11ea-9612-67d58a1fdb6f.png)
 
 
 
