@@ -1,459 +1,368 @@
-Membuat project baru dengan menggunakan template angular dengan nama buku-alamat. Sebelum membuat project, pastikan sudah menginstal NodeJS dan NPM pada komputer, dan pastinya angular sudah ada dikomputer kita. Berikut adalah langkah-langkah membuat project buku-alamat dengan Angular :
-1.	Pertama, kita masuk kedalam cmd, setelah itu kita buat project baru dengan perintah ng new buku-alamat. Perintah tersebut akan menghasilkan output Would you like to add Angular routing? (y/N). Ketik y untuk membuat Angular Routing yang berfungsi untuk mengatur navigasi halaman.Selanjutnya akan muncul pertanyaan Which stylesheet format would you like to use?. Pilihlah CSS untuk membuat pengaturan style desain menggunakan CSS.Pastikan perangkat terhubung dengan internet, karena ada beberapa komponen yang mengharuskan terhubung dengan internet.
+# **Buku Alamat**
+
+Membuat project baru dengan menggunakan template angular dengan nama **buku-alamat**. Sebelum membuat project, pastikan sudah menginstall ****NodeJS**** dan **NPM **pada komputer, dan pastinya **angular** sudah ada dikomputer kita.
+Berikut adalah langkah-langkah membuat project buku-alamat dengan Angular :
+
+1. Pertama, kita masuk kedalam cmd, setelah itu kita buat project baru dengan perintah **ng new buku-alamat**. Perintah tersebut akan menghasilkan _output Would you like to add Angular routing? (y/N)_. _Ketik y_ untuk membuat Angular Routing yang berfungsi untuk mengatur navigasi halaman.Selanjutnya akan muncul pertanyaan _Which stylesheet format would you like to use?. Pilihlah CSS_ untuk membuat pengaturan style desain menggunakan CSS.Pastikan perangkat terhubung dengan internet, karena ada beberapa komponen yang mengharuskan terhubung dengan internet.
  
 
  
 
 
+2. Selanjutnya adalah **cd buku-alamat** untuk masuk kedalam project yang sudah kita buat. Setelah masuk kedalam folder buku-alamat tulislah perintah **ng serve.**
+Tanda proses ini berhasil adalah munculnya informasi **Compiled successfully**. 
+Kemudian buka browser dan arahkan ke alamat **localhost:4200.** Artinya sistem Angular membuat server portable yang dapat diakses pada alamat domain localhost dengan port 4200.
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-2.	Selanjutnya adalah cd buku-alamat untuk masuk kedalam project yang sudah kita buat. Setelah masuk kedalam folder aplikasi Angular tulislah perintah ng serve.
-Tanda proses ini berhasil adalah munculnya informasi Compiled successfully. Buka browser Anda dan arahkan ke alamat localhost:4200. Artinya sistem Angular membuat server portable yang dapat diakses pada alamat domain localhost dengan port 4200.
-
-
+3. Gambar dibawah adalah menampilkan aplikasi Angular yang berhasil dibuat. 
 
  
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-	
-3.	Gambar dibawah adalah menampilkan aplikasi Angular yang berhasil Anda buat. 
-
- 
-
-4.	Struktur file pada Angular adalah sebagai berikut:
+4. Struktur file pada Angular adalah sebagai berikut:
 File utama pengembangan ada pada folder app. Folder tersebut berisi beberapa file diantaranya:
-•	app-routing-module.ts untuk mengatur navigasi.
-•	app.component.css untuk membuat style desain user interface
-•	app.component.html untuk membuat desain user interface.
-•	app.component.spec.ts
-•	app.component.ts untuk menuliskan perintah-perintah program termasuk algoritma.
-•	app.module.ts file utama aplikasi untuk mengatur library-libary yang digunakan termasuk mengatur routing dan component yang digunakan.
+• app-routing-module.ts untuk mengatur navigasi.
+• app.component.css untuk membuat style desain user interface
+• component.html untuk membuat desain user interface.
+• app.component.spec.ts
+• app.component.ts untuk menuliskan perintah-perintah program termasuk algoritma.
+• app.module.ts file utama aplikasi untuk mengatur library-libary yang digunakan termasuk mengatur routing dan component yang digunakan.
 
 
  
 
-5.	Pada project buku-alamat, kita akan menggunakan Material Desain sebagai framework UI. Yang dapat diakses melalui http://material.angular.io
+5. Pada project buku-alamat, kita akan menggunakan Material Desain sebagai framework UI. Yang dapat diakses melalui http://material.angular.io
 	
  
 
-
-6.	Untuk mengintegrasikan MD kedalam project Angular dengan perintah ng add @angular/material, kemudian pilih tema yang akan digunakan dalam project.
-
-
- 
-
-Menerapkan Template dalam Aplikasi
-
-7.	Memasukkan modul komponen Material Desain kedalam modul app.module.ts
- 
+6. Untuk mengintegrasikan MD kedalam project Angular dengan perintah ng add @angular/material, kemudian pilih tema yang akan digunakan dalam project.
 
 
 
+**Menerapkan Template dalam Aplikasi**
 
-
-
-
-
-
-
-
-
-
-8.	Memasukkan komponen desain pada app.component.html
-Selanjutnya adalah memasukkan komponen MD kedalam file app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar yang disediakan dalam module project. 
-
- 
-
-Membuat Desain UI :
--	Membuat Toolbar
-
-9.	Langkah pertama adalah menambahkan tombol Buat Alamat yang diletakkan pada sisi kanan Toolbar. Yaitu dengan menambahkan CSS pada file app.component.css
+7. Memasukkan modul komponen Material Desain kedalam modul app.module.ts
  
 
 
-
-
-
-
-
-
-
-
-
-10.	Selanjutnya adalah menambahkan  modul komponen Button pada app.module.ts
+8. Memasukkan komponen desain pada app.component.html
+Selanjutnya adalah memasukkan komponen MD kedalam file app.component.html. 
+Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar yang disediakan dalam module project. 
 
  
 
+**Membuat Desain UI **
+	-Membuat Toolbar
 
-11.	Selanjutnya menambahkan button pada app.component.html didalam Toolbar
-
-
+9. Langkah pertama adalah menambahkan tombol Buat Alamat yang diletakkan pada sisi kanan Toolbar. Yaitu dengan menambahkan CSS pada file app.component.css
  
 
 
+10. Selanjutnya adalah menambahkan  modul komponen Button pada app.module.ts
+
+ 
+
+11. Selanjutnya menambahkan button pada app.component.html didalam Toolbar
 
 
+ 
+         -Membuat Card Daftar Alamat
 
-
-
--	Membuat Card Daftar Alamat
-12.	Selanjutnya adalah membuat Card daftar alamat yang digunakan untuk menampilkan data alamat. Komponen yang dugunakan adalah Card, List, Icon, dan Button.
+12. Selanjutnya adalah membuat Card daftar alamat yang digunakan untuk menampilkan data alamat. Komponen yang dugunakan adalah Card, List, Icon, dan Button.
 Langkah pertama adalah memasukkan komponen Card, List, dan Icon kedalam app.module.ts
 
  
 
-13.	Selanjutnya adalah membuat desain card pada app.component.html. Kita perlu menambahkan gambar dengan nama avatar.png dan di simpan pada folder src/assets agar gambar tersebut muncul sebagai avatar pada list yang dibuat.
+13. Selanjutnya adalah membuat desain card pada app.component.html. Kita perlu menambahkan gambar dengan nama **avatar.png **dan di simpan pada folder **src/assets** agar gambar tersebut muncul sebagai avatar pada list yang dibuat.
 
  
 
-
-14.	Selanjutnya menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah.
-
- 
-
-15.	Dan hasilnya seperti gambar dibawah adalah Desain User Interface (UI) 
+14. Selanjutnya menambahkan CSS pada app.component.css. 
+CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah.
 
  
 
-
-
-
-
-
-
-
-
-Membuat List Menu
-
-16.	Langkah pertama adalah menambahkan kode pada bagian  app.module.ts
+15. Dan hasilnya seperti gambar dibawah adalah Desain User Interface (UI) 
 
  
 
-17.	Selanjutnya adalah memasukkan komponen mat icon dan mat menu seperti gambar dibawah pada app.component.html
- 
-18.	Dan hasilnya seperti gambar dibawah adalah List Menu 
+**Membuat List Menu**
 
+16. Langkah pertama adalah menambahkan kode pada bagian  app.module.ts
+
+ 
+
+17. Selanjutnya adalah memasukkan komponen mat icon dan mat menu seperti gambar dibawah pada app.component.html
+ 
+
+
+18. Dan hasilnya seperti gambar dibawah adalah List Menu.
 List menu merupakan komponen Material Desain untuk menampilkan daftar menu dalam tampilan popup yang muncul setelah sebuah tombol ditekan. Daftar menu yang akan kita tampilkan adalah DETAIL, EDIT, dan DELETE.
 
  
 
-Membuat Dialog Penambahan Alamat
+**Membuat Dialog Penambahan Alamat**
 
-19.	Langkah yang pertama adalah menambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts
-
- 
-
-20.	Selanjutnya adalah membuat Component baru untuk membuat desain dialog dengan perintah  ng generate component tambah-alamat . Pastikan terminal sudah mengarah pada project Angular. 
+19. Langkah yang pertama adalah menambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts
 
  
 
-
-
-
-
-
-21.	Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts
+20. Selanjutnya adalah membuat Component baru untuk membuat desain dialog dengan perintah  **ng generate component 
+tambah-alamat** . Pastikan terminal sudah mengarah pada project Angular. 
 
  
 
+21. Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts
 
-22.	Selanjutnya menambahkan komponen TambahAlamat tersebut pada atribut EntryComponents yang ada pada app.module.ts.
+ 
+
+22. Selanjutnya menambahkan komponen **TambahAlamat** tersebut pada atribut **EntryComponents** yang ada pada app.module.ts.
  
 
 	
-23.	Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html
+23. Membuat desain HTML untuk menambahkan alamat baru. Pada file **tambah-alamat/tambah-alamat.component.html**
  
 
 
-24.	Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts.
-Perintah tersebut berfungsi memanggil halaman TambahAlamatComponent
+24. Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts.
+Perintah tersebut berfungsi memanggil halaman TambahAlamatComponent.
 
  
 
-25.	Menambahkan perintah (click)="tambahAlamat()" pada file app.component.html.
-Perinth tersebut berfungsi memanggil fungsi tambahAlamat() pada saat tombol TAMBAH ALAMAT ditekan.
+25. Menambahkan perintah **(click)="tambahAlamat()"** pada file app.component.html.
+Perinth tersebut berfungsi **memanggil fungsi tambahAlamat() pada saat tombol TAMBAH ALAMAT ditekan**.
  
 
 
-26.	Dan hasilnya seperti gambar dibawah adalah Dialog Penambahan Alamat
- 
-
-Menambahkan Dialog Detail Alamat
-
-27.	Langkah pertama adalah menulis perintah ng generate component detail-alamat pada cmd dan akan mengasilkan beberapa file.
-
- 
-	
-28.	Selanjutnya menambahkan kode HTML pada detail-alamat.component.html
- 
-
-29.	Selanjutnya menambahkan  komponen DetailAlamatComponent pada EntryComponents dalam file app.module.ts. Kemudian tambahkan juga komponen DetailAlamatComponent pada app.component.
- 
+26. Dan hasilnya seperti gambar dibawah adalah Dialog Penambahan Alamat
  
 
 
-	
-30.	Kemudian panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu.
+**Menambahkan Dialog Detail Alamat**
+
+27. Langkah pertama adalah menulis perintah **ng generate component detail-alamat** pada cmd dan akan mengasilkan beberapa file.
+
+ 
+28. Selanjutnya menambahkan kode HTML pada detail-alamat.component.html
+ 
+
+29. Selanjutnya menambahkan  komponen **DetailAlamatComponent** pada **EntryComponents** dalam file app.module.ts. Kemudian tambahkan juga komponen **DetailAlamatComponent** pada app.component.
+ 
+ 
+
+30. Kemudian panggil fungsi **detailAlamat()** melalui tombol **DETAIL** pada list menu.
 
  
 
-
-31.	Dan hasilnya seperti gambar dibawah adalah Dialog Detail Alamat
-	Dialog detail alamat digunakan untuk menampilkan data alamat secara detail. Proses untuk membuat dialog detail alamat ini sama seperti saat membuat dialog tambah alamat. Perbedaannya hanyalah pada kode HTML pada dialog yang dibuat. 
-
-
- 
-
-Membuat Dialog Konfirmasi Hapus Data
-32.	Langkah pertama, membuat komponen dialog-konfirmasi
- 
-
-33.	Selanjutnya menambahkan  komponen DialogKonfirmasiComponent pada EntryComponents dalam file app.module.ts. Kemudian tambahkan juga komponen DialogKonfirmasiComponent pada app.component.
- 
-34.	 Selanjutnya tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html
- 
-35.	menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus!.
- 
-
-36.	Dan hasilnya seperti gambar dibawah adalah Dialog Konfirmasi Hapus
- 
-
-Membuat Dialog Edit Data
-37.	Dialog edit data para prinsipnya sama dengan dialog membuat data baru. Oleh sebab itu kita akan memanfaatkan desain UI membuat data baru untuk keperluan edit data. Langkah teknis untuk melakukan hal tersebut akan kita bahas secara spesifik pada bagian edit data. Oleh sebab itu, menu EDIT pada list alamat akan kita kerjakan pada tahap selanjutnya.
-
-Membuat API menggunakan Codeigniter
-38.	Pastikan perangkat  sudah memiliki  Apache web service atau memiliki xampp.
-API (Application Programming Interface) ini digunakan untuk media komunikasi antara aplikasi Angular dengan database. Hal ini dilakukan karena Angular tidak dapat berkomunikasi secara langsung dengan SQL database yang ada pada server. 
--	Instalasi Codeigniter
-File dapat diunduh dari repositori github https://github.com/faridsurya/restapi_codeigniter3. Ekstraksi file aplikasi dan pindahkan pada folder htdocs pada XAMPP. Ubah nama folder menjadi rest-api.
-
- 
-
-
-
-
-39.	Pertama, kita perlu untuk memasang modul HTTP pada app.module.ts
-
- 
-
-
-
-40.	Berikutnya adalah membuat api.service.ts dengan menjalankan perintah berikut ini melalui terminal. Perintah ng g service api akan menciptakan dua file yaitu api.service.spec.ts dan api.service.ts
+31. Dan hasilnya seperti gambar dibawah adalah Dialog Detail Alamat
+     ==> Dialog detail alamat digunakan untuk menampilkan data alamat secara detail. Proses untuk membuat dialog detail alamat ini sama seperti saat membuat dialog tambah alamat. Perbedaannya hanyalah pada kode HTML pada dialog yang dibuat. 
 
 
  
+**Membuat Dialog Konfirmasi Hapus Data**
 
-
-41.	Tuliskan kode berikut ini pada file api.service.ts.
-
+32. Langkah pertama, membuat komponen dialog-konfirmasi
  
 
-42.	Selanjutnya adalah membuat fungsi pada api.service.ts.
-
-
+33. Selanjutnya menambahkan  komponen** DialogKonfirmasiComponent** pada **EntryComponents** dalam file app.module.ts. Kemudian tambahkan juga komponen **DialogKonfirmasiComponent** pada app.component.
  
 
-
-43.	Setelah itu, memanggil data pada server melalui komponen app.component.ts
-Terdapat tiga bagian kode yang harus ditambahkan pada file app.component.ts. Kode this.getData() akan dieksekusi ketika halaman tersebut ditampilkan. Kode this.getData() akan mengeksekusi fungsi getData(). Fungsi tersebut memanggil this.api yang sudah dibuat pada tahap 4. Service yang dipanggil pada fungsi tersebut adalah fungsi status() yang memanggil data dari server http://localhost/rest-api/index.php/api/status.
+34. Selanjutnya tambahkan kode HTML pada file **dialog-konfirmasi/dialog-konfirmasi.html**
  
 
-
-44.	Jalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian Network dan terdapat tulisan ok pada status  yaitu permintaan data dari aplikasi Angular sudah berjalan dengan baik dan memperoleh response dari server sesuai dengan yang diharapkan.
-
+35. menambahkan fungsi **konfirmasi()** pada **dialog-konfirmasi/dialog-konfirmasi.ts** untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus!.
  
 
 
-Menampilkan Data Server
--	Menyediakan Data pada API
-45.	Pertama, Membuat Mysql database. Untuk melakukan hal ini, buatlah data dummy pada Mysql database. Buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Buatlah database baru dengan nama buku_alamat.
-Kesalahan saya saat membuat data adalah id nya belum AUTO_INCREMENT dank ode pos seharusnya tidak di  spasi. 
+36. Dan hasilnya seperti gambar dibawah adalah Dialog Konfirmasi Hapus.
  
 
 
-46.	Buatlah data sample dengan mengeksekusi kode sql
+**Membuat Dialog Edit Data**
+
+37. Dialog edit data pada prinsipnya sama dengan dialog membuat data baru. Oleh sebab itu kita akan memanfaatkan desain UI membuat data baru untuk keperluan edit data. Langkah teknis untuk melakukan hal tersebut akan kita bahas secara spesifik pada bagian edit data. Oleh sebab itu, menu EDIT pada list alamat akan kita kerjakan pada tahap selanjutnya.
+
+**Membuat API menggunakan Codeigniter**
+
+
+38. Pastikan perangkat  sudah memiliki  **Apache web service atau memiliki xampp.**
+**API (Application Programming Interface)** ini digunakan untuk media komunikasi antara aplikasi Angular dengan database. Hal ini dilakukan karena Angular tidak dapat berkomunikasi secara langsung dengan SQL database yang ada pada server. 
+
+	-Instalasi Codeigniter
+File dapat diunduh dari repositori **github https://github.com/faridsurya/restapi_codeigniter3**. Ekstraksi file aplikasi dan pindahkan pada folder htdocs pada XAMPP. Ubah nama folder menjadi **rest-api.**
 
  
 
-
-
-
-
-47.	 Buka file pada application/config/database.php kemudian isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama.
+39. Pertama, kita perlu untuk memasang modul HTTP pada app.module.ts
 
  
 
-48.	Berikutnya membuka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter.
-Kode pada gambar dibawah merupakan contoh API yang siap kita gunakan. Nama fungsi setelah tanda underscore (_) adalah metode transmisi data via HTTP. Misalnya data_get() maka itu berarti fungsi tersebut dapat diakses melalui url http://localhost/rest-api/index.php/api/data dengan metode GET.
+40. Berikutnya adalah membuat api.service.ts dengan menjalankan perintah berikut ini melalui terminal. Perintah **ng g service api** akan menciptakan dua file yaitu **api.service.spec.ts dan api.service.ts**
+
+
+
+41. Menuliskan kode berikut ini pada file api.service.ts.
 
  
 
+42. Selanjutnya adalah membuat fungsi pada api.service.ts.
 
 
-Menampilkan Data pada Aplikasi Angular
-49.	Pertama, update file api.service.ts 
+ 
+43. Setelah itu, memanggil data pada server melalui component app.component.ts
+Terdapat tiga bagian kode yang harus ditambahkan pada file app.component.ts. Kode this.getData() akan dieksekusi ketika halaman tersebut ditampilkan. Kode this.getData() akan mengeksekusi fungsi getData(). Service yang dipanggil pada fungsi tersebut adalah fungsi status() yang memanggil data dari server http://localhost/rest-api/index.php/api/status.
+ 
+
+
+44. Jalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian Network dan terdapat tulisan **ok** pada **status**  yaitu permintaan data dari aplikasi Angular sudah berjalan dengan baik dan memperoleh response dari server sesuai dengan yang diharapkan.
+
+ 
+
+**Menampilkan Data Server**
+
+	-Menyediakan Data pada API
+45. Pertama, Membuat Mysql database. Untuk melakukan hal ini, buatlah data dummy pada Mysql database. Buka aplikasi Phpmyadmin melalui browser dengan alamat **localhost/phpmyadmin**. Buatlah database baru dengan nama **buku_alamat.**
+Kesalahan saya saat membuat data adalah id nya belum AUTO_INCREMENT dan kode pos seharusnya tidak di spasi. 
+ 
+
+
+46. Membuat data sample dengan mengeksekusi kode sql.
+
+ 
+
+47. Buka file pada **application/config/database.php** kemudian isikan **buku_alamat** pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama.
+
+ 
+
+48. Berikutnya membuka file **application/controllers/Api.php** yang ada pada aplikasi **API Codeigniter.**
+Kode pada gambar dibawah merupakan contoh API yang siap kita gunakan. Nama fungsi setelah tanda underscore (_) adalah metode transmisi data via HTTP. Misalnya data_get() maka itu berarti fungsi tersebut dapat diakses melalui url **http://localhost/rest-api/index.php/api/data** dengan metode GET.
+
+ 
+
+**Menampilkan Data pada Aplikasi Angular**
+
+49. Pertama, update file api.service.ts 
 
  
 	
-50.	kedua, Update file app.component.ts.
+50. Kedua, Update file app.component.ts.
 
  
 
-
-51.	Jalankan aplikasi Angular dan periksa apakah data alamat yang disediakan oleh API Codeigniter sudah tesedia dengan memeriksa Network pada Browser.
-Gambar di atas adalah respon data yang dihasilkan oleh fungsi getData()
-
- 
-	
-52.	Ketiga, update file app.component.html.
- Kode *ngFor="let item of dataAlamat" yang ada pada tag list-item akan melakukan perulangan sepanjang data dataAlamat yang merupakan hasil dari pembacaan data pada server.
-
- 
-
-
-53.	Merupakan contoh tampilan data yang berhasil diambil dari server.
-
- 
-
-Menambahkan Data Baru
-
-54.	Pertama, buka kembali file api.service.ts dan sesuaikan kodenya sesuai modul 
- 
-
-
-55.	Kedua, buka file tambah-alamat.component.ts. Sesuaikan kode terhadap penambahan kode pada modul.
+51. Jalankan aplikasi Angular dan periksa apakah data alamat yang disediakan oleh API Codeigniter sudah tersedia dengan memeriksa Network pada Browser.
+Gambar di bawah adalah respon data yang dihasilkan oleh fungsi getData()
 
  
 	
-56.	Ketiga, buka file tambah-alamat.component.html dan sesuaikan kode seperti modul.
+52. Ketiga, update file app.component.html.
+Kode ***ngFor="let item of dataAlamat"** yang ada pada tag list-item akan melakukan perulangan sepanjang data dataAlamat yang merupakan hasil dari pembacaan data pada server.
 
+ 
+
+53. Merupakan contoh tampilan data yang berhasil diambil dari server.
+
+ 
+
+**Menambahkan Data Baru**
+
+54. Pertama, buka kembali file api.service.ts dan sesuaikan kodenya sesuai modul 
+ 
+
+
+55. Kedua, buka file tambah-alamat.component.ts. Sesuaikan kode terhadap penambahan kode pada modul.
+
+ 
+	
+56. Ketiga, buka file tambah-alamat.component.html dan sesuaikan kode seperti modul.
 Pada contoh ini, kita menggunakan [(ngModel)] untuk mengambil data input. 
  
 
-57.	Keempat, tambahkan modul Form pada app.module.ts
+
+57. Keempat, tambahkan modul Form pada app.module.ts
  
 
 
+**Membuat List Daftar Alamat Otomatis Diperbarui**
 
-
-Membuat List Daftar Alamat Otomatis Diperbarui
-
-58.	Untuk membuat data secara otomatis diperbarui ketika terdapat pembaruan data, buka file app.component.ts dan sesuaikan code seperti modul.
+58. Untuk membuat data secara otomatis diperbarui ketika terdapat pembaruan data, buka file app.component.ts dan sesuaikan code seperti modul.
 
  
 
-Menampilkan Data
+**Menampilkan Data**
+
 Tahap ini kita akan menampilkan detail data yang tersimpan. Kita akan melakukan modifikasi kode agar data yang ditampilkan merupakan data yang sebenarnya.
 
-59.	Pertama, sesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html.
+59. Pertama, sesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html.
 Membuka detail alamat dieksekusi oleh perintah (click)="detailAlamat(item)". Parameter item merupakan object yang didalamnya terdapat data-data alamat (nama, email, hp, dll).
  
 
 
-60.	Kedua, buka file app.component.ts dan sesuaikan kode dengan kode modul
+60. Kedua, buka file app.component.ts dan sesuaikan kode dengan kode modul.
 Atribut data:item pada object dialogRef akan mengirimkan data item ke komponen dialog detail data.
 
  
 
-
-
-61.	Ketiga, buka file detail-alamat.component.ts dan sesuaikan kode menjadi seperti berikut:
+61. Ketiga, buka file detail-alamat.component.ts dan sesuaikan kode seperti modul.
 Object data : any merupakan variabel yang dapat dibaca pada komponen HTML.
 
  
 
-
-62.	Keempat, buka file detail-alamat.component.html dan sesuaikan kode menjadi seperti berikut ini:
+62. Keempat, buka file **detail-alamat.component.html** dan sesuaikan kode sesuai modul.
 {{data.nama}} akan menampilkan variabel nama yang diperoleh dari list data. Nama atribut pada objek data merupakan nama atribut yang ada pada database.
 
  
 
-Memperbarui Data
+**Memperbarui Data**
 
 Untuk memperbarui data, kita akan menggunakan desain UI yang sama dengan fungsi penambahan data. Kita akan melakukan modifikasi pada file tambah-alamat.component.ts sehingga dapat berfungsi juga untuk melakukan pembaruan data.
 
-63.	Pertama, buka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item)).
+63. Pertama, buka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item)).
 
  
 
-
-64.	Kedua, sesuaikan kode pada app.component.ts sehingga fungsi untuk menampilkan dialog formulir menjadi seperti berikut:
+64. Kedua, sesuaikan kode pada app.component.ts sehingga fungsi untuk menampilkan dialog formulir.
 Parameter data akan dikirimkan ke dialog sebagai data masukan yang ditampilkan pada formulir. Proses ini mirip dengan prosedur untuk menampilkan detail data yang sudah dibahas pada bagian sebelum ini.
 
  
 	
-65.	Ketiga, sesuaikan file tambah-alamat.component.ts menjadi seperti di bawah ini:
-Variabel data akan diisi oleh data detail alamat jika nilai variabel itemData bernilai null. Kita juga perlu melakukan modifikasi juga terhadap file app.component.ts untuk fungsi buatAlamat() agar fungsi simpan(data) memiliki dua fungsi yakni menambahkan data baru atau memperbarui data yang sudah ada
+65. Ketiga, sesuaikan file tambah-alamat.component.ts seperti modul.
+Variabel data akan diisi oleh data detail alamat jika nilai variabel itemData bernilai null.
 
  
 
-
-66.	Kita juga perlu melakukan modifikasi juga terhadap file app.component.ts untuk fungsi buatAlamat() agar fungsi simpan(data) memiliki dua fungsi yakni menambahkan data baru atau memperbarui data yang sudah ada. Sesuaikan kode pada app.component.ts menjadi seperti berikut ini:
+66. Kita juga perlu melakukan modifikasi juga terhadap file app.component.ts untuk fungsi buatAlamat() agar fungsi simpan(data) memiliki dua fungsi yakni menambahkan data baru atau memperbarui data yang sudah ada. Sesuaikan kode pada app.component.ts menjadi seperti modul.
  
 
-Menghapus Data
 
-67.	Untuk menambahka fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada app.component.ts
+**Menghapus Data**
+
+67. Untuk menambahka fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada app.component.ts
  
 
 	
-68.	Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data
+68. Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter **id** data.
 
  
 
 
-69.	
+69. Dan hasil project buku-alamat pada localhost:4200	
  
 
-Mendistribusikan Aplikasi ke Website
+
+**Mendistribusikan Aplikasi ke Website**
 
 Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. 
 
-70.	Perintah tersebut akan menciptakan folder dist pada proyek Angular.
- 
-
-71.	File-file di atas merupakan file hasil deployment Angular yang dapat dijalankan di berbagai lingkungan misalnya web, ekstensi Chrome, aplikasi desktop, maupun aplikasi mobile. Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat
-
+70. Perintah** ng build --base-href ./**  akan menciptakan folder **dist** pada proyek Angular.
  
 
 
+71. File-file  dibawah ini merupakan file hasil deployment Angular yang dapat dijalankan di berbagai lingkungan misalnya web, ekstensi Chrome, aplikasi desktop, maupun aplikasi mobile. Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah **buku-alamat**.
+
+ 
 
 
-72.	File-file di atas merupakan file hasil deployment Angular yang dapat dijalankan di berbagai lingkungan misalnya web, ekstensi Chrome, aplikasi desktop, maupun aplikasi mobile. Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat
-
+72. Akses melalui browser dengan alamat **localhost/buku-alamat**. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web.
  
 
 
