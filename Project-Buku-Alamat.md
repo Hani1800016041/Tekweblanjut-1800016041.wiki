@@ -54,7 +54,7 @@ Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar yang d
 ![8 (2)](https://user-images.githubusercontent.com/62321785/80119592-19b32600-85b4-11ea-8905-678052787a00.png)
 
 
-** Membuat Desain UI **
+**Membuat Desain UI**
 
 	-Membuat Toolbar
 
